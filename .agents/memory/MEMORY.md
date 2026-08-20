@@ -1,0 +1,3 @@
+- [AgroBangla architecture](agrobangla-arch.md) — contract-first React+Express app; API server must be restarted (not hot-reload) after adding routes
+- [Leaflet in Vite](leaflet-vite.md) — requires dynamic import pattern to avoid Vite pre-bundle errors; peer dep warnings with React 19 are harmless
+- [Gemini integration](gemini-integration.md) — AI chat (SSE stream) and image disease detection both use gemini-2.5-flash via @google/genai ^2.8.0; GEMINI_API_KEY required
